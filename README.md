@@ -1,6 +1,8 @@
 # Git Training Wall
 Um projeto de mural para os participantes do curso de Git e GtHub contribuirem aplicando os conceitos aprendidos no curso.
 
+Isto é apenas um exemplo, tou a completar o exercício final do curso Git
+
 ## Sobre o curso
 
 [https://brorlandi.github.io/curso-git/](https://brorlandi.github.io/curso-git/)
